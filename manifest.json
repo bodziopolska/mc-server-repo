@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "minecraftVersion": "1.21", 
+  "loader": "neoforge",
+  "mods": [
+    {
+      "name": "camera-neoforge-1.1.8+26.1.2.jar",
+      "url": "https://raw.githubusercontent.com/bodziopolska/mc-server-repo/main/mods/camera-neoforge-1.1.8%2B26.1.2.jar"
+    },
+    {
+      "name": "framework-neoforge-26.1.2-0.13.22.jar",
+      "url": "https://raw.githubusercontent.com/bodziopolska/mc-server-repo/main/mods/framework-neoforge-26.1.2-0.13.22.jar"
+    },
+    {
+      "name": "refurbished_furniture-neoforge-26.1.2-1.0.23.jar",
+      "url": "https://raw.githubusercontent.com/bodziopolska/mc-server-repo/main/mods/refurbished_furniture-neoforge-26.1.2-1.0.23.jar"
+    },
+    {
+      "name": "worldedit-mod-7.4.3-beta-01.jar",
+      "url": "https://raw.githubusercontent.com/bodziopolska/mc-server-repo/main/mods/worldedit-mod-7.4.3-beta-01.jar"
+    }
+  ]
+}
